@@ -42,3 +42,4 @@
 6. Välj Netbiosdomännamn (Viktors)
 7. Nästa
 8. Nästa
+9. Installera
