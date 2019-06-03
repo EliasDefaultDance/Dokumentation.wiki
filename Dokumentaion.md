@@ -43,3 +43,26 @@
 7. Nästa
 8. Nästa
 9. Installera
+
+## AD Konstruktion
+1. Inne i Server Manager, klicka verktyg upp till höger och öppna AD Administrationscenter
+2. På väster sida högerklickar du på det som slutar på (lokal) - "Viktors (lokal)". Välj nytt och organisational Unit (OU). Namnge - Jag gjorde tre stycken, Umeå, Skellefteå och Stockholm. Kryssa även i rutan för skydd mot borttagning.
+3. Gå in i det nya OU. Högerklicka och skapa tre nya grupper, Admin (plats), Arkitekt (plats) och Ekonomi (plats). platsen bytes ut mot Umeå, Skellefteå och Stockholm. Gör samma i alla OU.
+
+## Lösenordspolicy
+1. Viktors (Lokal) i AD admincenter
+2. System
+3. "Password settings container"
+4. Högerklicka och gå in på "Lösenordsinställningar"
+* minsta Lösenordslängd: 10
+* Nyligen använda lösenord får inte användas: 5
+* Lösenord måste uppfylla krav på komplexitet: Ja
+* Lagra lösenord med omvändbar kryptering: Nej
+* Framtvinga lägsta lösenordsålder: 1
+* Framtvinga högsta lösenordsålder: 90
+* Använd lådprincip för konto: Ja
+* Antal felaktiga inloggningsförsök: 10
+* Återställ antal misslyckade inloggningsförsök: 30 (min)
+* Kontot kommer att låsas tills en administratör manuellt låser upp kontot
+6. Lägg till... Skriv "Domänanvändare", "Domängäster" och "Domändatorer" kontrollera namn, blir det understruket så funkar det.
+7. Spara
